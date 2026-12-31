@@ -1,0 +1,2 @@
+'Window.guards' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.deadline' depends on axioms: [propext, Classical.choice, Quot.sound]

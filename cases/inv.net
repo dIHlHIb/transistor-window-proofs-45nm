@@ -1,0 +1,8 @@
+rail 970 1030
+temp 0 85
+offset 25
+ramp A up 12
+node Y high 0 10 16 20
+mos n Y A 0 1
+mos p Y A V 1
+below Y 200 85 115

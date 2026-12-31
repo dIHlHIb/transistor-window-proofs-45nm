@@ -1,0 +1,10 @@
+inv bounds 554 bias checks 18544 min sampled slack (mA,fC) 2.749e-08 3.894e-05
+inv 32 corners, dt 0.5 and 0.25 ps, worst sampled spare (mV) 199.834 max change (mV) 0.00064
+nand2 bounds 1722 bias checks 60176 min sampled slack (mA,fC) 2.749e-08 5.076e-06
+nand2 32 corners, dt 0.5 and 0.25 ps, worst sampled spare (mV) 199.944 max change (mV) 7e-05
+nor2 bounds 2088 bias checks 73184 min sampled slack (mA,fC) 1.079e-07 4.372e-06
+nor2 32 corners, dt 0.5 and 0.25 ps, worst sampled spare (mV) 169.4845 max change (mV) 0.00011
+tg bounds 592 bias checks 19488 min sampled slack (mA,fC) 5.543e-09 3.908e-05
+tg 32 corners, dt 0.5 and 0.25 ps, worst sampled spare (mV) 168.3038 max change (mV) 0.00097
+read6 bounds 2448 bias checks 92480 min sampled slack (mA,fC) 1.185e-10 2.832e-06
+read6 32 corners, dt 0.5 and 0.25 ps, worst sampled spare (mV) 245.264 265.0 634.6768 119.7122 max change (mV) 0.02191

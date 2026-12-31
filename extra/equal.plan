@@ -1,0 +1,7 @@
+guard Y + -245 -185 1070 1200
+guard X + -178 -146 270 305
+drop Y 445 465
+drop X 182 200
+drop Y 285 301
+drop X 130 146
+drop Y 185 200

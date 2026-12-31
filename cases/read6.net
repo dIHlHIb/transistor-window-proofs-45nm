@@ -1,0 +1,18 @@
+rail 970 1030
+temp 0 85
+offset 25
+ramp W up 24
+node L low 0 5 32 40
+node H high 0 5 32 40
+node BL high 0 5 50 60
+node BH high 0 5 50 60
+mos n L H 0 6
+mos p L H V 1
+mos n H L 0 1
+mos p H L V 2
+mos n BL W L 1
+mos n BH W H 1
+below L 300 0 190
+above H 700 0 190
+below BL 650 150 190
+above BH 850 150 190
