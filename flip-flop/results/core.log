@@ -1,0 +1,14 @@
+'Window.guards' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.deadline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.Capture.strictAdvance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.Capture.protect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.Capture.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.Capture.paired' does not depend on any axioms
+'Window.Capture.prune' does not depend on any axioms
+'Window.Capture.slab' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.Capture.combine' does not depend on any axioms
+'Window.Capture.corrected' does not depend on any axioms
+'Window.Capture.ends' does not depend on any axioms
+'Window.Capture.corners' does not depend on any axioms
+'Window.Capture.overlapBound' does not depend on any axioms
+'Window.Capture.redundant' does not depend on any axioms

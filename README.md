@@ -24,6 +24,13 @@ transistors: a proved latest settling time over all 2^128 pairs of old and new
 operands, glitches included, 135.328 ns for the ripple adder and 18.144 ns for
 the prefix adder, at 970–975 mV and 80–85 °C with the loads stated there.
 
+**[A whole D flip-flop](flip-flop/README.md)**, 22 fingers of 250 nm: data on the
+rail from 62 ps before to 6 ps after the rising clock midpoint gives a valid
+output from 90 to 100 ps, for either bit, from any starting voltages, at
+970–1030 mV, 0–85 °C and ±25 mV on every gate. Simulation misses the value at
+22.602 ps setup, so the 62 ps are sufficient, not the smallest. One capture, ideal
+complementary clocks; two such cells cannot be chained on this statement alone.
+
 **Proved only under the [comparison equations](METHOD.md) with this card's
 95 parameter pairs, assuming a solution continues through the window.**
 The equations change the charge option and p gate leakage and omit gate

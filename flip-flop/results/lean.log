@@ -1,0 +1,36 @@
+0 0 970 985 0 40
+'block0' does not depend on any axioms
+1 0 985 1000 0 40
+'block0' does not depend on any axioms
+2 0 1000 1015 0 40
+'block0' does not depend on any axioms
+3 0 1015 1030 0 40
+'block0' does not depend on any axioms
+4 0 970 985 40 65
+'block0' does not depend on any axioms
+5 0 985 1000 40 65
+'block0' does not depend on any axioms
+6 0 1000 1015 40 65
+'block0' does not depend on any axioms
+7 0 1015 1030 40 65
+'block0' does not depend on any axioms
+8 0 970 980 65 85
+'block0' does not depend on any axioms
+9 0 980 995 65 85
+'block0' does not depend on any axioms
+10 0 995 1010 65 85
+'block0' does not depend on any axioms
+11 0 1010 1030 65 85
+'block0' does not depend on any axioms
+12 1 970 990 0 45
+'block0' does not depend on any axioms
+13 1 990 1010 0 45
+'block0' does not depend on any axioms
+14 1 1010 1030 0 45
+'block0' does not depend on any axioms
+15 1 970 990 45 85
+'block0' does not depend on any axioms
+16 1 990 1010 45 85
+'block0' does not depend on any axioms
+17 1 1010 1030 45 85
+'block0' does not depend on any axioms

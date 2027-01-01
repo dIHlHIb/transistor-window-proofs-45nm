@@ -1,5 +1,5 @@
 #!/bin/sh
-# Every check of the three parts that needs no transistor model card. Run: sh check_all.sh
+# Every check of the four parts that needs no transistor model card. Run: sh check_all.sh
 # Lean 4.19.0 is used if found (LEAN=/path/to/lean), otherwise its two checks are skipped.
 cd "$(dirname "$0")" || exit 1
 top=$PWD
@@ -34,6 +34,10 @@ else
 fi
 cd "$top/adders-32bit" || exit 1
 check 'adders-32bit: its own check_all.sh' sh check_all.sh
+cd "$top/flip-flop" || exit 1
+check 'flip-flop: file digests' sums SHA256SUMS
+check 'flip-flop: damaged evidence refused' python3 -B reject.py
+check 'flip-flop: recorded numbers' python3 -B validate.py
 echo 'Not run here, needs the model card: device bounds and the 12 + 12 certificates (see REPRODUCE.md in each part).'
 echo "check_all: $ok passed, $bad failed, $skip skipped"
 test "$bad" = 0

@@ -1,0 +1,55 @@
+0-970-985-0-40 min margin 113 mV, calls leaves checks 161704 2891680 5140
+AD samples 638913 minimum micro-unit margins 24.417371769526284 1349.5000418699856
+exported 5140 Tape0.lean
+0-985-1000-0-40 min margin 124 mV, calls leaves checks 158770 2879411 5142
+AD samples 627393 minimum micro-unit margins 24.172240953871295 1399.5002034454083
+exported 5142 Tape1.lean
+0-1000-1015-0-40 min margin 133 mV, calls leaves checks 157716 2906099 5140
+AD samples 622661 minimum micro-unit margins 24.206950713533203 787.129731221241
+exported 5140 Tape2.lean
+0-1015-1030-0-40 min margin 139 mV, calls leaves checks 154508 2914394 5142
+AD samples 609739 minimum micro-unit margins 24.219365583404986 483.55506781939766
+exported 5142 Tape3.lean
+0-970-985-40-65 min margin 65 mV, calls leaves checks 161750 2559381 5150
+AD samples 638277 minimum micro-unit margins 24.24569895413104 1149.500140964461
+exported 5150 Tape4.lean
+0-985-1000-40-65 min margin 86 mV, calls leaves checks 159428 2514608 5144
+AD samples 629229 minimum micro-unit margins 24.23970855187171 1249.5000297461029
+exported 5144 Tape5.lean
+0-1000-1015-40-65 min margin 102 mV, calls leaves checks 156402 2506821 5144
+AD samples 616765 minimum micro-unit margins 24.20370192997718 795.3189604409563
+exported 5144 Tape6.lean
+0-1015-1030-40-65 min margin 115 mV, calls leaves checks 154690 2540908 5141
+AD samples 610195 minimum micro-unit margins 24.187166128400964 1249.500240557325
+exported 5141 Tape7.lean
+0-970-980-65-85 min margin 12 mV, calls leaves checks 171876 2847278 5653
+AD samples 679904 minimum micro-unit margins 24.204414735148806 1149.5001777178259
+exported 5653 Tape8.lean
+0-980-995-65-85 min margin 3 mV, calls leaves checks 161092 2663197 5155
+AD samples 635660 minimum micro-unit margins 24.221372825382577 1149.5000481651805
+exported 5155 Tape9.lean
+0-995-1010-65-85 min margin 37 mV, calls leaves checks 159122 2690694 5152
+AD samples 628042 minimum micro-unit margins 24.21314645892636 1149.5001001485798
+exported 5152 Tape10.lean
+0-1010-1030-65-85 min margin 31 mV, calls leaves checks 157364 2828424 5150
+AD samples 621995 minimum micro-unit margins 24.206562856670747 1149.5001787397923
+exported 5150 Tape11.lean
+1-970-990-0-45 min margin 106 mV, calls leaves checks 158006 3190343 5132
+AD samples 624963 minimum micro-unit margins 24.389688043538754 813.6117484091956
+exported 5132 Tape12.lean
+1-990-1010-0-45 min margin 130 mV, calls leaves checks 156398 3207461 5133
+AD samples 618562 minimum micro-unit margins 24.276092157599624 1649.500101549027
+exported 5133 Tape13.lean
+1-1010-1030-0-45 min margin 150 mV, calls leaves checks 150804 3107169 5132
+AD samples 596270 minimum micro-unit margins 24.203714104476994 1525.369465965021
+exported 5132 Tape14.lean
+1-970-990-45-85 min margin 62 mV, calls leaves checks 199652 4714779 6196
+AD samples 798685 minimum micro-unit margins 24.292588495657974 1047.0751471156254
+exported 6196 Tape15.lean
+1-990-1010-45-85 min margin 97 mV, calls leaves checks 161280 3624153 5148
+AD samples 637557 minimum micro-unit margins 24.22645755252242 1614.8362900258799
+exported 5148 Tape16.lean
+1-1010-1030-45-85 min margin 131 mV, calls leaves checks 155952 3625907 5147
+AD samples 616120 minimum micro-unit margins 23.822667779408377 1449.5003458543797
+exported 5147 Tape17.lean
+complete from 90 to 100 ps. Minimum mV by bit [3, 62] totals 2896514 54212707 94141
