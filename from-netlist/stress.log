@@ -1,0 +1,13 @@
+{"case": "AOI21", "boxes": 29254, "calls": 721084, "current_slack": 0.0002438294523185854, "charge_slack": 0.0034860615560319275, "seconds": 4.9706}
+{"case": "BUF", "boxes": 13705, "calls": 332124, "current_slack": 0.00013519766865516733, "charge_slack": 0.003240921472752234, "seconds": 1.5889}
+{"case": "CARRY", "boxes": 37444, "calls": 922486, "current_slack": 8.602036389927475e-05, "charge_slack": 0.02505704469513148, "seconds": 7.0595}
+{"case": "INV", "boxes": 2405, "calls": 57897, "current_slack": 0.020954274998334455, "charge_slack": 0.2195525774732232, "seconds": 0.3053}
+{"case": "MUX2", "boxes": 15534, "calls": 376530, "current_slack": 0.0002734164338636138, "charge_slack": 0.020095095707802102, "seconds": 2.6828}
+{"case": "NAND2", "boxes": 13308, "calls": 325728, "current_slack": 0.0009173384830512784, "charge_slack": 0.02931804837862728, "seconds": 4.222}
+{"case": "NAND3", "boxes": 38264, "calls": 962432, "current_slack": 0.0009173384830512784, "charge_slack": 0.01344940144190332, "seconds": 15.4194}
+{"case": "NOR2", "boxes": 22295, "calls": 550004, "current_slack": 0.0013046354500618508, "charge_slack": 0.006524193311634008, "seconds": 5.0967}
+{"case": "NOR3", "boxes": 70717, "calls": 1792318, "current_slack": 1.847512438458582e-05, "charge_slack": 0.006524193311634008, "seconds": 11.9055}
+{"case": "OAI21", "boxes": 46588, "calls": 1150556, "current_slack": 1.5549908039591916e-05, "charge_slack": 0.006535086118674371, "seconds": 5.1746}
+{"case": "TRI", "boxes": 23254, "calls": 572734, "current_slack": 0.00026061135132716083, "charge_slack": 0.0037086091469973326, "seconds": 6.0579}
+{"case": "XOR2", "boxes": 34043, "calls": 840028, "current_slack": 0.00022284098252199202, "charge_slack": 0.004980538030849857, "seconds": 8.2322}
+{"case": "extra", "boxes": 47672, "calls": 1170028, "current_slack": 7.405100159815993e-05, "charge_slack": 0.0077172319433884695, "seconds": 7.6655}

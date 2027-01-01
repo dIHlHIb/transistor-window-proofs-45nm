@@ -11,7 +11,8 @@ of a solution or a guarantee for the default card.
 
 The raw input from the [public mirror](ORIGIN.md) matched both the reference
 file digest and the digest of the 95 selected pairs. The independent reader
-checks both. No other card fields enter this computation. The two terminal
+now takes 96 pairs, these 95 and cgidl, and checks the file digest and the
+digest of the 96. No other card fields enter this computation. The two terminal
 evaluators share the mathematical specification, parameter names and
 geometry. The second evaluator imports no code from the first.
 
@@ -249,5 +250,4 @@ equations make this a model sensitivity check.
 · [Proof boundary](METHOD.md). No Lean executable was available to this
 review. The comparison source, exported arithmetic and supplied logs
 were inspected. Lean results are credited to the original run.
-All review software and text were produced by OpenAI models without
-human engineering review.
+The review software and text were written by AI systems.

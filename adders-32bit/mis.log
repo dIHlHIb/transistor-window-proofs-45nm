@@ -1,0 +1,25 @@
+held 240 2 1 -972 16 [947,1045]
+held 960 1 1 -969 16 [964,989]
+held 240 1 1 -972 16 [955,1045]
+held 960 3 0 27 1 [-30,36]
+loaded-G 0 8000 half [4444,4816] delay [444,816] slew [1180,3080]
+carry 0 8000 half [4988,5428] delay [988,1428] slew [-230,1990]
+table 0 8000 half [4472,4784] delay [472,784] slew [1350,2900]
+loaded-G 1 8000 half [5092,5404] delay [1092,1404] slew [1030,2600]
+carry 1 8000 half [5604,5976] delay [1604,1976] slew [-130,1770]
+table 1 8000 half [5120,5376] delay [1120,1376] slew [1170,2450]
+loaded-G 2 8000 half [4580,4860] delay [580,860] slew [850,2300]
+carry 2 8000 half [5064,5400] delay [1064,1400] slew [-70,1640]
+table 2 8000 half [4600,4836] delay [600,836] slew [980,2160]
+both minus later single >= 232
+both minus later single >= 176
+both minus later single >= 284
+table 3 500 half [556,592] delay [306,342] slew [430,630]
+table 3 1000 half [908,956] delay [408,456] slew [500,740]
+table 3 1500 half [1240,1296] delay [490,546] slew [620,910]
+table 3 2000 half [1556,1624] delay [556,624] slew [720,1080]
+table 3 2500 half [1860,1940] delay [610,690] slew [820,1230]
+table 3 3000 half [2160,2252] delay [660,752] slew [900,1380]
+table 3 3500 half [2452,2556] delay [702,806] slew [980,1510]
+table 3 4000 half [2744,2860] delay [744,860] slew [1050,1650]
+STA upper 5588 MIS lower 5604 gap 16

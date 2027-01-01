@@ -1,0 +1,77 @@
+# upper, hot box
+UPPER ripple dt 16 : all outputs inside 60 mV / 915 mV from 121680 ps (output 31), inside 30/70% from 121184 ps. profiles 197 steps 688564 cpu 28.4
+UPPER tree dt 16 : all outputs inside 60 mV / 915 mV from 18352 ps (output 31), inside 30/70% from 17856 ps. profiles 295 steps 162965 cpu 7.0
+UPPER tree dt 8 : all outputs inside 60 mV / 915 mV from 17848 ps (output 31), inside 30/70% from 17368 ps. profiles 295 steps 314185 cpu 12.0
+# upper, two end bands of the wide range (in these runs the per-output label 60/915 means 100 mV from either rail)
+band 970
+output 7 wire 1109 settled(60/915 mV) 14016
+output 15 wire 1221 settled(60/915 mV) 16320
+output 23 wire 1333 settled(60/915 mV) 18272
+output 31 wire 1445 settled(60/915 mV) 18592
+output 32 wire 3561 settled(60/915 mV) 12736
+UPPER tree dt 16 : all outputs within 100 mV of the rails from 18592 ps (output 31), inside 30/70% from 18240 ps. profiles 295 steps 158251 cpu 5.9
+rc 0
+output 7 wire 158 settled(60/915 mV) 35104
+output 15 wire 254 settled(60/915 mV) 65536
+output 23 wire 350 settled(60/915 mV) 95984
+output 31 wire 446 settled(60/915 mV) 126400
+output 32 wire 448 settled(60/915 mV) 125824
+UPPER ripple dt 16 : all outputs within 100 mV of the rails from 126400 ps (output 31), inside 30/70% from 126048 ps. profiles 197 steps 595940 cpu 19.4
+rc 0
+band 1025
+output 7 wire 1109 settled(60/915 mV) 13088
+output 15 wire 1221 settled(60/915 mV) 15152
+output 23 wire 1333 settled(60/915 mV) 16896
+output 31 wire 1445 settled(60/915 mV) 17200
+output 32 wire 3561 settled(60/915 mV) 11952
+UPPER tree dt 16 : all outputs within 100 mV of the rails from 17200 ps (output 31), inside 30/70% from 16864 ps. profiles 295 steps 142922 cpu 5.1
+rc 0
+output 7 wire 158 settled(60/915 mV) 31968
+output 15 wire 254 settled(60/915 mV) 59232
+output 23 wire 350 settled(60/915 mV) 86496
+output 31 wire 446 settled(60/915 mV) 113760
+output 32 wire 448 settled(60/915 mV) 113248
+UPPER ripple dt 16 : all outputs within 100 mV of the rails from 113760 ps (output 31), inside 30/70% from 113408 ps. profiles 197 steps 536242 cpu 17.3
+rc 0
+# lower, the package's two witnesses
+wire 124 0->1 cannot cross half before 18408, final spec not before 18896
+wire 184 0->1 cannot cross half before 33168, final spec not before 33656
+wire 244 0->1 cannot cross half before 47924, final spec not before 48412
+wire 304 0->1 cannot cross half before 62680, final spec not before 63168
+wire 364 0->1 cannot cross half before 77440, final spec not before 77924
+wire 424 0->1 cannot cross half before 92196, final spec not before 92680
+wire 447 1->0 cannot cross half before 95684, final spec not before 95876
+wire 448 0->1 cannot cross half before 96172, final spec not before 96308
+LOWER ripple dt 4 profiles 74 steps 946283 cpu 29.4
+rc 0
+wire 1445 1->0 cannot cross half before 13544, final spec not before 13664
+LOWER tree dt 8 profiles 70 steps 220423 cpu 10.7
+# most significant bits: 1 both rise, 2 only A31, 3 only B31; wire 448 is carry-out
+case 1 wire 440 half supply in [5176,5340]
+case 1 wire 448 half supply in [5708,5896]
+case 2 wire 440 half supply in [4512,4748]
+case 2 wire 448 half supply in [5088,5348]
+case 3 wire 440 half supply in [4660,4792]
+case 3 wire 448 half supply in [5168,5320]
+# the two-gate carry cone in a stock public circuit simulator with the raw card and lumped loads, seconds
+both half                =   5.80134e-09
+upper half                =   5.21557e-09
+lower half                =   5.24371e-09
+# same case: table without interpolation, and assumed pin capacitance
+   exact entries: Gbar delay upper 629.1 lower 727.1 slew 2136/1569, second delay 608.6
+package case: no-interpolation table 5335.72 ps; both 5802.1 upper 5216.2 lower 5244.2; miss 466.3
+  receiver cap 1 fF: table 5329.96
+  receiver cap 2 fF: table 5335.72
+  receiver cap 3 fF: table 5341.46
+rc 0
+# ripple witness with 240 fF on every output
+witness V 970 half 31894.8 last outside 30/70 32128.0
+ripple witness cases 1 seed 1 dt 4: latest outside 30/70 32128, outside 60/915 mV 32428, deadline 135328; pairs with a glitching output 0, outputs crossing half 3+ times 0; least margin to my envelope 1000000000.0 mV (wire 0), to package carry profile 1000000000.0 mV (wire 0); violations 0; worst fffffffe 0 -> ffffffff 1; cpu 0.3
+# two implementations of the device law at 800000 random points (V, fC, mA)
+0 max diff 7.22e-16 of max 1.1
+1 max diff 1.78e-15 of max 1.98
+2 max diff 5e-16 of max 1.01
+3 max diff 6.66e-15 of max 2.01
+4 max diff 1.85e-09 of max 6.66e-05
+5 max diff 6.72e-15 of max 2.01
+6 max diff 7.2e-16 of max 5.86e-05

@@ -1,0 +1,4 @@
+rail [970, 990] temperature [0, 85] signed set order [['W'], ['X'], ['Y'], ['W', 'X'], ['X', 'Y'], ['W', 'X', 'Y']]
+time fs 100000 101000 voltage walls [8, 233, -17, 385, 908, -370] charge at start [1135507, 2975863, 636862, 5710235, 29702092, -12262209, 1467461, 7842670, 29426186, -8864845, 29718311, -8115643] charge at end [1142750, 2967768, 667791, 5703674, 29825934, -12362814, 1517436, 7833630, 29593868, -8971218, 29912848, -8224637]
+neighbors False normalized voltage walls [8, 233, -17, 385, 388, -370] upper inflow for -Y -13745 slack -86861000
+neighbors True normalized voltage walls [8, 233, -17, 256, 388, -370] upper inflow for -Y -105606 slack 5000000

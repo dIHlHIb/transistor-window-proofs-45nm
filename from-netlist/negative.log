@@ -1,0 +1,50 @@
+refused OAI21 transcription truth table Y
+refused extra field fields
+refused missing fields
+refused polarity switch contention
+refused broken pullup truth table Y
+refused wrong gate truth table Y
+refused short short or fixed link
+refused unknown pin device or pin
+refused launch launch
+refused bad load integer or range
+refused noninteger integer or range
+refused temperature integer or range
+refused zero slew integer or range
+refused shift direction integer or range
+refused wrong logic truth table Y
+refused threshold integer or range
+refused disconnected unused input or undriven node
+refused too many devices empty or size
+refused duplicate JSON key duplicate key
+verified alternate first slab from 0 to 1000 fs
+refused forged identity netlist identity
+refused spare certificate field certificate fields
+refused drop band supply cover
+refused leave supply gap supply cover
+refused skip ramp voltage launch 0/0
+refused empty path empty or long path
+refused launch guard voltage launch 0/0
+refused false speed charge rate 0/0
+refused false deadline window mismatch
+refused false floor window mismatch
+refused missing output array shape
+refused fractional stop integer or range
+refused missing rate array shape
+refused invalid time integer or range
+refused negative level wrong output or level
+refused truncate missing crossing or no positive floor
+refused fake interval oracle certificate fields
+refused changed load netlist identity
+refused rehash load charge rate 0/1
+refused changed supply netlist identity
+refused rehash supply supply cover
+refused changed ramp netlist identity
+refused rehash ramp charge rate 3/0
+refused changed replace level netlist identity
+refused rehash replace level wrong output or level
+refused changed shift netlist identity
+refused rehash shift charge rate 0/0
+refused changed reverse D/S netlist identity
+refused short horizon [970, 990] mV threshold not enclosed [None, None]
+positive path and all refusals checked

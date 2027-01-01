@@ -27,6 +27,12 @@ every unused card field. The optional second implementation reads more
 fields directly. Its samples apply to the file supplied to that run.
 The [independent review](REVIEW.md) used the raw file from that mirror.
 It matched the reference raw digest above as well as the 95-pair digest.
+In the first public version the review program had one further card value,
+cgidl, written in [finger.hpp](review/finger.hpp). It is now read from the
+user's card by [prepare.py](review/prepare.py), which checks 96 pairs with digest
+`5195855754712d5c41e39fcaeb9f3ef411c1b2d2fccbd6dd5df715be7bd06f1f`.
+The number is the same, so no bound or result changed: the rebuilt program
+gives the stored files in [review/data](review/data) again byte for byte.
 Keep the card, generated headers and compiled libraries outside the distribution.
 The [MIT license](LICENSE) covers this package. Obtain external inputs
 separately under their own terms. No BSIM simulator source is included.
@@ -53,6 +59,6 @@ and checked window results on new decks. The algorithm is incomplete.
 There is no claim of priority for reachability, first crossings, interval
 analysis, BSIM equations or transistor-level verification.
 
-Code, tests, experiments and text produced by OpenAI models. No human
-engineering review. No model card, extracted parameters or executable
+AI systems from two makers wrote and reviewed it.
+No model card, extracted parameters or executable
 is part of this release.

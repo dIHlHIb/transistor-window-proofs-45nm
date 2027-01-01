@@ -1,0 +1,8 @@
+rejected wrong C in partial carry
+rejected wrong fanout in partial carry
+rejected no output charging
+rejected bad time scale
+rejected zero duration
+rejected missing grid region
+rejected empty gate rectangle
+rejected outside ceiling

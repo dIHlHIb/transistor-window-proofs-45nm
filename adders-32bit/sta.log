@@ -1,0 +1,4 @@
+ripple all max 88008.8054 output 31 carry rise 87205.2801 fall 87646.9730
+ripple low31_zero max 7131.3077 output 31 carry rise 5334.9375 fall 5748.6923
+tree all max 13177.2340 output 31 carry rise 9048.5037 fall 9368.0383
+tree low31_zero max 9208.3686 output 32 carry rise 8220.3140 fall 9208.3686

@@ -1,0 +1,12 @@
+band 970 975 logic 1112 link 3976 failures 0
+band 975 980 logic 1112 link 3976 failures 0
+band 980 985 logic 1112 link 3968 failures 0
+band 985 990 logic 1080 link 3840 failures 0
+band 990 995 logic 1076 link 3848 failures 0
+band 995 1000 logic 1084 link 3872 failures 0
+band 1000 1005 logic 1060 link 3760 failures 0
+band 1005 1010 logic 1056 link 3760 failures 0
+band 1010 1015 logic 1056 link 3752 failures 0
+band 1015 1020 logic 1052 link 3768 failures 0
+band 1020 1025 logic 1028 link 3664 failures 0
+band 1025 1030 logic 1036 link 3680 failures 0

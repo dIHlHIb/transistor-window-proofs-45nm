@@ -1,0 +1,28 @@
+'Window.guards' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.deadline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.Moving.sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.Moving.neighbor' does not depend on any axioms
+'Window.Moving.project' does not depend on any axioms
+'Window.Moving.window' does not depend on any axioms
+'Addition.arithmetic' depends on axioms: [propext, Quot.sound]
+'Addition.all33' depends on axioms: [propext, Quot.sound]
+'Addition.Tree.all33' depends on axioms: [propext, Quot.sound]
+'Addition.ripple' depends on axioms: [propext, Quot.sound]
+'Addition.prefix32' depends on axioms: [propext, Quot.sound]
+'Addition.late' depends on axioms: [propext, Quot.sound]
+'Addition.fixedLow' depends on axioms: [propext, Quot.sound]
+'Addition.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Addition.named' does not depend on any axioms
+'Addition.Forest.all33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Addition.Forest.witness' does not depend on any axioms
+'Addition.Wide.ripple' depends on axioms: [propext, Quot.sound]
+'Addition.Wide.prefix32' depends on axioms: [propext, Quot.sound]
+'Addition.Wide.levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+ripple 384 gates 1280 devices 640 dynamic nodes fanout {0: 33, 1: 224, 2: 96, 3: 31}
+tree 694 gates 2146 devices 1073 dynamic nodes fanout {0: 34, 1: 377, 2: 283}
+rejected 448 N 447 440
+rejected 75 N 64 67
+rejected 66 I 67 -1
+rejected 65 I 1 -1
+rejected 76 L 75 77777
+rejected 1006 N 1000 1004

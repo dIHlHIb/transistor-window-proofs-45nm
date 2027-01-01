@@ -1,0 +1,24 @@
+pads 0 0 0 1.07e-05 6.96e-12 0 3.84e-11  6.0s
+pads 0 0 0 0 5.09e-10 0 9.87e-10  6.0s
+pads 0 0 0 0 2.08e-08 0 9.68e-06  6.0s
+guard inv 0 C 240 fan 0 V 970-975 y [-72.7,1053.8] x [-159.8,1120.9] slack 6521 aC worst inflow -0.0056 uA ok
+guard inv 0 C 240 fan 0 V 970-970 y [-72.6,1048.9] x [-159.8,1115.9] slack 6525 aC worst inflow -0.0055 uA ok
+guard inv 0 C 240 fan 1 V 970-975 y [-69.9,1053.8] x [-159.8,1120.7] slack 6521 aC worst inflow -0.0056 uA ok
+guard inv 0 C 240 fan 1 V 970-970 y [-69.9,1048.8] x [-159.8,1115.7] slack 6525 aC worst inflow -0.0055 uA ok
+guard inv 0 C 240 fan 2 V 970-975 y [-67.2,1053.8] x [-159.8,1120.7] slack 6521 aC worst inflow -0.0056 uA ok
+guard inv 0 C 240 fan 2 V 970-970 y [-67.2,1048.8] x [-159.8,1115.7] slack 6525 aC worst inflow -0.0055 uA ok
+guard inv 0 C 240 fan 3 V 970-975 y [-64.7,1053.7] x [-159.8,1120.7] slack 6521 aC worst inflow -0.0056 uA ok
+guard inv 0 C 240 fan 3 V 970-970 y [-64.7,1048.8] x [-159.8,1115.7] slack 6525 aC worst inflow -0.0055 uA ok
+guard inv 1 C 240 fan 0 V 970-975 y [-74.7,1053.9] x [-205.0,1180.0] slack 16888 aC worst inflow -76.9035 uA ok
+guard inv 1 C 240 fan 0 V 970-970 y [-74.7,1048.9] x [-205.0,1175.0] slack 16898 aC worst inflow -76.7765 uA ok
+guard inv 1 C 240 fan 1 V 970-975 y [-72.0,1053.9] x [-205.0,1180.0] slack 14888 aC worst inflow -66.0737 uA ok
+guard inv 1 C 240 fan 1 V 970-970 y [-72.0,1048.8] x [-205.0,1175.0] slack 14912 aC worst inflow -65.9501 uA ok
+guard inv 1 C 240 fan 2 V 970-975 y [-69.3,1053.8] x [-205.0,1180.0] slack 12889 aC worst inflow -58.2364 uA ok
+guard inv 1 C 240 fan 2 V 970-970 y [-69.2,1048.8] x [-205.0,1175.0] slack 12927 aC worst inflow -58.1154 uA ok
+guard inv 1 C 240 fan 3 V 970-975 y [-66.6,1053.8] x [-205.0,1180.0] slack 10889 aC worst inflow -48.1853 uA ok
+guard inv 1 C 240 fan 3 V 970-970 y [-66.6,1048.8] x [-205.0,1175.0] slack 10941 aC worst inflow -50.1549 uA ok
+guard inv 0 C 960 fan 1 V 970-975 y [-32.4,995.0] x [-159.8,1120.6] slack 6521 aC worst inflow -0.0056 uA ok
+guard inv 0 C 960 fan 1 V 970-970 y [-32.4,990.0] x [-159.8,1115.6] slack 6525 aC worst inflow -0.0055 uA ok
+guard inv 0 C 960 fan 3 V 970-975 y [-31.3,995.2] x [-159.8,1120.6] slack 6521 aC worst inflow -0.0056 uA ok
+guard inv 0 C 960 fan 3 V 970-970 y [-31.3,990.2] x [-159.8,1115.6] slack 6525 aC worst inflow -0.0055 uA ok
+7.1s

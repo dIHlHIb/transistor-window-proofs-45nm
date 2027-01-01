@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="378" viewBox="0 0 950 378" role="img" aria-labelledby="title">
+<title id="title">Carry-out first half-supply contacts in ps. Both rising inputs are slower than either alone.</title>
+<rect width="950" height="378" fill="#f8fafb"/>
+<text x="28" y="36" font-family="system-ui,sans-serif" font-size="23" font-weight="650" fill="#12263a" text-anchor="start">When does carry-out first reach half supply?</text>
+<text x="28" y="63" font-family="system-ui,sans-serif" font-size="15" font-weight="400" fill="#526476" text-anchor="start">Ripple adder   /   lower 31 bits held at zero   /   8 ns rising ramps   /   time from launch in ps</text>
+<line x1="195.0" y1="86" x2="195.0" y2="307" stroke="#d2dee3" stroke-width="1" />
+<text x="195.0" y="331" font-family="system-ui,sans-serif" font-size="14" font-weight="400" fill="#526476" text-anchor="middle">4800</text>
+<line x1="311.0" y1="86" x2="311.0" y2="307" stroke="#d2dee3" stroke-width="1" />
+<text x="311.0" y="331" font-family="system-ui,sans-serif" font-size="14" font-weight="400" fill="#526476" text-anchor="middle">5000</text>
+<line x1="427.0" y1="86" x2="427.0" y2="307" stroke="#d2dee3" stroke-width="1" />
+<text x="427.0" y="331" font-family="system-ui,sans-serif" font-size="14" font-weight="400" fill="#526476" text-anchor="middle">5200</text>
+<line x1="543.0" y1="86" x2="543.0" y2="307" stroke="#d2dee3" stroke-width="1" />
+<text x="543.0" y="331" font-family="system-ui,sans-serif" font-size="14" font-weight="400" fill="#526476" text-anchor="middle">5400</text>
+<line x1="659.0" y1="86" x2="659.0" y2="307" stroke="#d2dee3" stroke-width="1" />
+<text x="659.0" y="331" font-family="system-ui,sans-serif" font-size="14" font-weight="400" fill="#526476" text-anchor="middle">5600</text>
+<line x1="775.0" y1="86" x2="775.0" y2="307" stroke="#d2dee3" stroke-width="1" />
+<text x="775.0" y="331" font-family="system-ui,sans-serif" font-size="14" font-weight="400" fill="#526476" text-anchor="middle">5800</text>
+<line x1="891.0" y1="86" x2="891.0" y2="307" stroke="#d2dee3" stroke-width="1" />
+<text x="891.0" y="331" font-family="system-ui,sans-serif" font-size="14" font-weight="400" fill="#526476" text-anchor="middle">6000</text>
+<text x="28" y="122" font-family="system-ui,sans-serif" font-size="17" font-weight="550" fill="#12263a" text-anchor="start">Only A rises</text>
+<line x1="304.04" y1="116" x2="559.24" y2="116" stroke="#16647c" stroke-width="22" />
+<text x="431.64" y="121" font-family="system-ui,sans-serif" font-size="15" font-weight="650" fill="white" text-anchor="middle">4988 – 5428</text>
+<text x="28" y="176" font-family="system-ui,sans-serif" font-size="17" font-weight="550" fill="#12263a" text-anchor="start">Only B rises</text>
+<line x1="348.12" y1="170" x2="543.0" y2="170" stroke="#16647c" stroke-width="22" />
+<text x="445.56" y="175" font-family="system-ui,sans-serif" font-size="15" font-weight="650" fill="white" text-anchor="middle">5064 – 5400</text>
+<text x="28" y="230" font-family="system-ui,sans-serif" font-size="17" font-weight="550" fill="#12263a" text-anchor="start">Both rise</text>
+<line x1="661.32" y1="224" x2="877.08" y2="224" stroke="#ac4328" stroke-width="22" />
+<text x="769.2" y="229" font-family="system-ui,sans-serif" font-size="15" font-weight="650" fill="white" text-anchor="middle">5604 – 5976</text>
+<line x1="652.04" y1="90" x2="652.04" y2="298" stroke="#12263a" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="28" y="286" font-family="system-ui,sans-serif" font-size="17" font-weight="550" fill="#12263a" text-anchor="start">Table prediction</text>
+<line x1="505.27" y1="271" x2="505.27" y2="293" stroke="#12263a" stroke-width="4" />
+<text x="495.27" y="287" font-family="system-ui,sans-serif" font-size="15" font-weight="600" fill="#12263a" text-anchor="end">5334.94</text>
+<text x="660.04" y="287" font-family="system-ui,sans-serif" font-size="15" font-weight="600" fill="#12263a" text-anchor="start">5588 upper bound</text>
+<text x="28" y="361" font-family="system-ui,sans-serif" font-size="15" font-weight="400" fill="#526476" text-anchor="start">Each bar encloses a first contact. The earliest double-switch time exceeds the table upper bound by 16 ps.</text>
+</svg>

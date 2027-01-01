@@ -1,0 +1,28 @@
+guard OK
+logic 0 00 432 tail 17
+logic 0 01 828 tail 9
+logic 0 02 828 tail 9
+logic 0 10 1052 tail 33
+logic 0 11 964 tail 20
+logic 0 12 408 tail 4
+logic 1 00 452 tail 25
+logic 1 01 868 tail 17
+logic 1 02 864 tail 17
+logic 1 10 1128 tail 41
+logic 1 11 996 tail 27
+logic 1 12 420 tail 10
+logic 2 00 480 tail 33
+logic 2 01 908 tail 26
+logic 2 02 904 tail 25
+logic 2 10 1236 tail 49
+logic 2 11 1032 tail 33
+logic 2 12 432 tail 16
+link 1 00 0 tail 14
+link 1 01 1876 tail 15
+link 1 10 0 tail 16
+link 1 11 1868 tail 21
+link 3 00 0 tail 18
+link 3 01 1880 tail 19
+link 3 10 0 tail 20
+link 3 11 1876 tail 24
+recovery 4568 stop 135328 steps 49235 loops 38

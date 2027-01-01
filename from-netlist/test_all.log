@@ -1,0 +1,5 @@
+regenerated INV full path, byte identical
+full readout checked [['Y', 300, 23000, 38000], ['Y', 700, 13000, 22000]]
+refused short path as full
+refused last row charge rate 280/0
+forced failure in proposal only, automatic retry verified

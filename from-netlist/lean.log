@@ -1,0 +1,6 @@
+'Window.guards' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.deadline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.Moving.sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.Moving.neighbor' does not depend on any axioms
+'Window.Moving.project' does not depend on any axioms
+'Window.Moving.window' does not depend on any axioms

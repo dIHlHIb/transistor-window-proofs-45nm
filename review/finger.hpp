@@ -206,7 +206,7 @@ template<class N> struct Finger {
                 N y=Ex(-p.bgidl/cut(x,lo(cross),hi(x)));
                 tail=lo(x)>hi(cross)?y:join(y,tail);
             }
-            N satJ=inc([&](N vj){N c3=vj*vj*vj;return c3/(c(.0002)+c3);},pos(j));
+            N satJ=inc([&](N vj){N c3=vj*vj*vj;return c3/(c(p.cgidl)+c3);},pos(j));
             return c(1e-6)*p.agidl*x*tail*satJ;
         };
         auto diode=[&](N j,bool src){

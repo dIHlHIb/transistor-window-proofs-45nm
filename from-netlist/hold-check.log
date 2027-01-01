@@ -1,0 +1,12 @@
+{"case": "AOI21", "status": "PROVED", "all_fs": [["Y", 300, 32000, 72000], ["Y", 700, 16000, 33000]], "through_fs": 500000, "steps": 893, "rates": 10716, "min_gap": 1758, "min_margin": 0, "seconds": 7.3794}
+{"case": "BUF", "status": "PROVED", "all_fs": [["Y", 300, 24000, 57000], ["Y", 700, 35000, 95000]], "through_fs": 500000, "steps": 922, "rates": 3688, "min_gap": 19962, "min_margin": 0, "seconds": 1.839}
+{"case": "CARRY", "status": "PROVED", "all_fs": [["Y", 300, 29000, 82000], ["Y", 700, 42000, 128000]], "through_fs": 500000, "steps": 967, "rates": 7736, "min_gap": 653, "min_margin": 0, "seconds": 7.9505}
+{"case": "INV", "status": "PROVED", "all_fs": [["Y", 300, 23000, 38000], ["Y", 700, 13000, 22000]], "through_fs": 500000, "steps": 843, "rates": 1686, "min_gap": 55846, "min_margin": 0, "seconds": 0.3573}
+{"case": "MUX2", "status": "PROVED", "all_fs": [["Y", 300, 15000, 36000], ["Y", 700, 27000, 76000]], "through_fs": 500000, "steps": 894, "rates": 3576, "min_gap": 18064, "min_margin": 0, "seconds": 2.4081}
+{"case": "NAND2", "status": "PROVED", "all_fs": [["Y", 300, 32000, 70000], ["Y", 700, 16000, 32000]], "through_fs": 500000, "steps": 890, "rates": 5340, "min_gap": 1170, "min_margin": 0, "seconds": 4.5048}
+{"case": "NAND3", "status": "UNKNOWN", "step": "extension", "reason": "[Errno 2] No such file or directory: 'full/NAND3.json'", "seconds": 0.0006}
+{"case": "NOR2", "status": "PROVED", "all_fs": [["Y", 300, 20000, 56000], ["Y", 700, 43000, 144000]], "through_fs": 500000, "steps": 985, "rates": 5910, "min_gap": 16285, "min_margin": 0, "seconds": 4.8568}
+{"case": "NOR3", "status": "PROVED", "all_fs": [["Y", 300, 21000, 78000], ["Y", 700, 56000, 240000]], "through_fs": 500000, "steps": 1117, "rates": 13404, "min_gap": 16706, "min_margin": 0, "seconds": 17.183}
+{"case": "OAI21", "status": "PROVED", "all_fs": [["Y", 300, 20000, 59000], ["Y", 700, 44000, 149000]], "through_fs": 500000, "steps": 994, "rates": 11928, "min_gap": 15932, "min_margin": 0, "seconds": 7.6559}
+{"case": "TRI", "status": "PROVED", "all_fs": [["Y", 300, 31000, 69000], ["Y", 700, 15000, 32000]], "through_fs": 500000, "steps": 887, "rates": 12418, "min_gap": 15323, "min_margin": 0, "seconds": 6.4112}
+{"case": "XOR2", "status": "PROVED", "all_fs": [["Y", 300, 29000, 75000], ["Y", 700, 15000, 33000]], "through_fs": 500000, "steps": 898, "rates": 7184, "min_gap": 3084, "min_margin": 0, "seconds": 8.0696}
