@@ -7,7 +7,7 @@ law follows [dIHlHIb's 45 nm comparison model](https://github.com/dIHlHIb/transi
 See also the [device derivation](https://github.com/dIHlHIb/transistor-window-proofs-45nm/blob/main/REVIEW.md).
 It uses parameters of the PTM bulk HP 45 nm card. It fixes geometry,
 junction, mobility, leakage and charge conventions, including cvchargemod
-1, no oxide ratio in p gate leakage and no body or gate resistance network.
+1, no oxide ratio in p gate leakage and no body or gate resistance network. For the pinned card this factor equals 1, so leaving it out changes nothing.
 It differs from running the card with simulator defaults. No claim about
 BSIM compliance, calibration, extracted interconnect, power integrity or
 manufactured parts.

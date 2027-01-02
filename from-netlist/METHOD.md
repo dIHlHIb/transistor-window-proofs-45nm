@@ -9,8 +9,7 @@ with the same 1 µm by 45 nm geometry and pinned
 [read-cycle equations](https://github.com/dIHlHIb/sram-read-restore-cycle/blob/main/PROOF.md).
 Use the PTM 45 nm HP bulk parameters identified in [Sources](SOURCES.md).
 One MOS line is one finger. D/S areas are 0.10/0.11 µm² and perimeters
-1.3/1.2 µm. The law uses cvchargemod 1, omits the oxide ratio in p
-gate leakage and omits gate and body resistance. It differs from
+1.3/1.2 µm. The law uses cvchargemod 1, omits the oxide ratio in p gate leakage and omits gate and body resistance. For the pinned card this factor equals 1, so leaving it out changes nothing. The bottom junction grading is a card value still written in finger.hpp; it equals the value in the pinned card. It differs from
 default-card simulation.
 
 Use continuous dynamic node voltages, constant ground shunts and ideal

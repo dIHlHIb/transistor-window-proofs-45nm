@@ -32,15 +32,13 @@ there shows how far the trapezoidal rule and Gear 2 miss it at given step counts
 
 **[A whole D flip-flop](flip-flop/README.md)**, 22 fingers of 250 nm: data on the
 rail from 62 ps before to 6 ps after the rising clock midpoint gives a valid
-output from 90 to 100 ps, for either bit, from any starting voltages, at
-970–1030 mV, 0–85 °C and ±25 mV on every gate. Simulation misses the value at
-22.602 ps setup, so the 62 ps are sufficient, not the smallest. One capture, ideal
+output from 90 to 100 ps, for either bit, from any starting voltages between the rails at 100 ps before the clock midpoint, with 1.5–1.7 fF added on each internal node and 2.5–3.5 fF on Q, at
+970–1030 mV, 0–85 °C and ±25 mV on every gate. 62 ps are sufficient. Simulation misses the value at 22.602 ps setup, so the smallest sufficient setup is above that. Whether less than 62 ps is enough is open. One capture, ideal
 complementary clocks; two such cells cannot be chained on this statement alone.
 
 **Proved only under the [comparison equations](METHOD.md) with this card's
-95 parameter pairs, assuming a solution continues through the window.**
-The equations change the charge option and p gate leakage and omit gate
-and body resistance relative to default card simulation. The results
+95 parameter pairs, assuming a solution continues through the window.** Existence is not proved for the five windows, from-netlist or the flip-flop. It is argued for the adders in [EXISTENCE.md](adders-32bit/EXISTENCE.md).
+The equations change the charge option and omit gate and body resistance relative to default card simulation. They also leave out the oxide ratio factor in p gate leakage, which equals 1 for this card. In 24 ngspice runs of the inverter, NAND2, NOR2 and transmission gate the card as shipped moved the settling time by at most 0.04 ps. This is a numerical comparison, not part of the proof. The results
 apply to every such solution. They give no silicon guarantee.
 
 These are large **1 µm × 45 nm fingers**. Both stacks use a 6:1 finger

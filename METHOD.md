@@ -18,8 +18,7 @@ at exact biases, with the [pinned source](UPSTREAM.sha256). The present
 decks do not import the read-cycle storage voltage errors, disturbances,
 moving supply or controller. In particular
 this is the BSIM4-derived comparison law, with the PTM 45 nm high performance
-bulk parameters. It uses cvchargemod 1, omits the oxide ratio factor in
-p gate leakage and omits gate and body resistance. A simulation using all
+bulk parameters. It uses cvchargemod 1, omits the oxide ratio factor in p gate leakage and omits gate and body resistance. For the pinned card this factor equals 1, so leaving it out changes nothing. A simulation using all
 the card defaults would implement a different law. One finger has drawn
 width 1 µm, length 45 nm, drain/source areas 0.10/0.11 µm² and perimeters
 1.3/1.2 µm. Device charge comes in addition to the explicit ground shunt.
