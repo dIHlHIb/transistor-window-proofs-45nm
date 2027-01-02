@@ -1,0 +1,12 @@
+rejected family 0 8 parameter coverage
+rejected family 0 9 parameter coverage
+rejected family 2 3 strict contraction or self-map
+rejected family 3 1 strict contraction or self-map
+rejected family 1 7 derivative signs
+rejected family 1 9 derivative signs
+rejected family 1 1 period width
+rejected family 2 0 unordered
+rejected fast 0 3 corner section containment
+rejected slow 0 2 corner section containment
+rejected slow 0 5 unordered
+Original accepted, 11 mutations rejected

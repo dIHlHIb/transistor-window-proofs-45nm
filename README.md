@@ -24,6 +24,12 @@ transistors: a proved latest settling time over all 2^128 pairs of old and new
 operands, glitches included, 135.328 ns for the ripple adder and 18.144 ns for
 the prefix adder, at 970–975 mV and 80–85 °C with the loads stated there.
 
+**[The period of a ring oscillator](ring-period/README.md)**: a three-inverter
+ring at 170 mV and 0 °C has one attracting periodic orbit through the stated
+section, and its period lies between 853.239732 and 853.239747 ns. Over ±8 µV
+of supply and ±4 mK the period and both of its slopes are enclosed. The table
+there shows how far the trapezoidal rule and Gear 2 miss it at given step counts.
+
 **[A whole D flip-flop](flip-flop/README.md)**, 22 fingers of 250 nm: data on the
 rail from 62 ps before to 6 ps after the rising clock midpoint gives a valid
 output from 90 to 100 ps, for either bit, from any starting voltages, at

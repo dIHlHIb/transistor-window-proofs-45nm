@@ -1,0 +1,5 @@
+'Return.fixed' depends on axioms: [propext]
+'Oscillator.Family.viaMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oscillator.Fast.viaMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oscillator.Slow.viaMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oscillator.rectangle' does not depend on any axioms

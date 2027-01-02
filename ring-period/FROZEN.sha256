@@ -1,0 +1,4 @@
+# SHA-256 of the unredacted pre-run document at the time in FROZEN.utc
+# 6eb83784b120cb2f17f932fd15875da7c03718112875c743a81cd85c83885614
+# The line below verifies only the distributed redaction, made after the run.
+27c9f2104d1d7849f1461d7762c687182c416c4e54e753c899b7b17a149d649b  BEFORE.md
